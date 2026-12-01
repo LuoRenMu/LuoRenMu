@@ -1,4 +1,1 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=BA1DF7&width=435&lines=nonsense)](https://git.io/typing-svg)
-
-
-
+[![GitHub Roast 评分卡](https://ghfind.com/api/card/mini/luorenmu)](https://ghfind.com/u/luorenmu?ref=badge)
